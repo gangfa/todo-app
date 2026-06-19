@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang=zh-CN>
+<html lang="zh-CN">
 <head>
-<meta charset=UTF-8>
-<meta name=viewport content=width=device-width, initial-scale=1.0>
-<title>鎴戠殑寰呭姙娓呭崟</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>&#x6211;&#x7684;&#x5F85;&#x529E;&#x6E05;&#x5355;</title>
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body {
-  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   background: linear-gradient(180deg, #e8f5fe 0%, #f3e8fd 100%);
   min-height: 100vh;
   display: flex;
@@ -16,7 +16,7 @@ body {
 }
 .app { width: 100%; max-width: 520px; }
 
-/* 澶撮儴 */
+/* &#x5934;&#x90E8; */
 .header {
   display: flex; align-items: center; justify-content: space-between;
   margin-bottom: 6px; padding: 0 4px;
@@ -29,7 +29,7 @@ body {
 }
 .header-text p { font-size: 12px; color: #a0a4b8; font-weight: 400; }
 
-/* 璇█鍒囨崲 */
+/* &#x8BED;&#x8A00;&#x5207;&#x6362; */
 .lang-switch {
   position: relative;
 }
@@ -62,7 +62,7 @@ body {
 .lang-option:hover { background: #f5f3fc; }
 .lang-option.active { background: #ede8f8; font-weight: 600; }
 
-/* 缁熻鍗＄墖 */
+/* &#x7EDF;&#x8BA1;&#x5361;&#x7247; */
 .stats-row {
   display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px;
 }
@@ -82,7 +82,7 @@ body {
 .stat-info .stat-label { font-size: 13px; color: #8e8ea0; margin-bottom: 2px; }
 .stat-info .stat-num { font-size: 22px; font-weight: 700; color: #2c2c3a; }
 
-/* 杈撳叆鍖?*/
+/* &#x8F93;&#x5165;&#x533A; */
 .input-area { display: flex; gap: 8px; margin-bottom: 16px; }
 .input-area input {
   flex: 1; padding: 12px 14px; background: #f7f7fa;
@@ -98,7 +98,7 @@ body {
   border: 1.5px solid transparent; border-radius: 14px; font-size: 14px;
   color: #2c2c3a; outline: none; cursor: pointer;
   appearance: none; -webkit-appearance: none;
-  background-image: url(data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238e8ea0' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E);
+  background-image: url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238e8ea0' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
   background-repeat: no-repeat; background-position: right 10px center;
   padding-right: 28px;
   transition: border-color 0.25s;
@@ -116,7 +116,7 @@ body {
 .btn-add:hover { opacity: 0.9; }
 .btn-add:active { transform: scale(0.96); }
 
-/* 宸ュ叿鏍?*/
+/* &#x5DE5;&#x5177;&#x680F; */
 .toolbar {
   display: flex; justify-content: space-between; align-items: center;
   margin-bottom: 10px; padding: 0 2px;
@@ -131,7 +131,7 @@ body {
 .tool-btn:hover { background: #fff; color: #7c6fd6; }
 .tool-btn.danger:hover { color: #e74c3c; background: #fef0ef; }
 
-/* 浠诲姟鍒楄〃 */
+/* &#x4EFB;&#x52A1;&#x5217;&#x8868; */
 .task-list {
   background: #fff; border-radius: 16px; padding: 4px 12px;
   box-shadow: 0 2px 16px rgba(124,111,214,0.06); border: 1px solid #f0edf8;
@@ -141,7 +141,7 @@ body {
 .task-list::-webkit-scrollbar-track { background: transparent; }
 .task-list::-webkit-scrollbar-thumb { background: #dcd7f0; border-radius: 8px; }
 
-/* 绌虹姸鎬?*/
+/* &#x7A7A;&#x72B6;&#x6001; */
 .empty-state {
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   padding: 48px 20px 36px; color: #b8b8cc;
@@ -150,7 +150,7 @@ body {
 .empty-state .empty-title { font-size: 16px; font-weight: 600; color: #a0a0b8; margin-bottom: 4px; }
 .empty-state .empty-sub { font-size: 13px; color: #c4c4d4; }
 
-/* 浠诲姟椤?*/
+/* &#x4EFB;&#x52A1;&#x9879; */
 .task-item {
   display: flex; align-items: center; gap: 8px; padding: 10px 4px;
   border-bottom: 1px solid #f5f3fa; transition: background 0.15s; border-radius: 8px;
@@ -209,134 +209,134 @@ body {
 </style>
 </head>
 <body>
-<div class=app>
-  <div class=header>
-    <div class=header-left>
-      <div class=header-icon>
-        <svg viewBox=0 0 32 32 fill=none>
-          <rect x=5 y=7 width=22 height=3 rx=1.5 fill=#7c6fd6/>
-          <rect x=5 y=14 width=16 height=3 rx=1.5 fill=#9180e8/>
-          <rect x=5 y=21 width=19 height=3 rx=1.5 fill=#7c6fd6/>
-          <circle cx=3 cy=8.5 r=3 fill=#5267c9/>
-          <circle cx=0 cy=15.5 r=3 fill=#7c6fd6/>
-          <circle cx=3 cy=22.5 r=3 fill=#2ecc71/>
+<div class="app">
+  <div class="header">
+    <div class="header-left">
+      <div class="header-icon">
+        <svg viewBox="0 0 32 32" fill="none">
+          <rect x="5" y="7" width="22" height="3" rx="1.5" fill="#7c6fd6"/>
+          <rect x="5" y="14" width="16" height="3" rx="1.5" fill="#9180e8"/>
+          <rect x="5" y="21" width="19" height="3" rx="1.5" fill="#7c6fd6"/>
+          <circle cx="3" cy="8.5" r="3" fill="#5267c9"/>
+          <circle cx="0" cy="15.5" r="3" fill="#7c6fd6"/>
+          <circle cx="3" cy="22.5" r="3" fill="#2ecc71"/>
         </svg>
       </div>
-      <div class=header-text>
-        <h1 data-i18n=title>鎴戠殑寰呭姙娓呭崟</h1>
-        <p data-i18n=subtitle>绠＄悊浣犵殑鏃ュ父浠诲姟</p>
+      <div class="header-text">
+        <h1 data-i18n="title">&#x6211;&#x7684;&#x5F85;&#x529E;&#x6E05;&#x5355;</h1>
+        <p data-i18n="subtitle">&#x7BA1;&#x7406;&#x4F60;&#x7684;&#x65E5;&#x5E38;&#x4EFB;&#x52A1;</p>
       </div>
     </div>
-    <!-- 璇█鍒囨崲 -->
-    <div class=lang-switch id=langSwitch>
-      <button class=lang-current id=langBtn>馃寪</button>
-      <div class=lang-dropdown id=langDropdown>
-        <button class=lang-option data-lang=zh>馃嚚馃嚦 涓枃</button>
-        <button class=lang-option data-lang=ja>馃嚡馃嚨 鏃ユ湰瑾?/button>
-        <button class=lang-option data-lang=ko>馃嚢馃嚪 頃滉淡鞏?/button>
-        <button class=lang-option data-lang=en>馃嚭馃嚫 English</button>
-        <button class=lang-option data-lang=es>馃嚜馃嚫 Espa帽ol</button>
-      </div>
-    </div>
-  </div>
-
-  <div class=stats-row>
-    <div class=stat-card>
-      <div class=stat-icon todo>
-        <svg width=18 height=18 viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=2.5><circle cx=12 cy=12 r=10/></svg>
-      </div>
-      <div class=stat-info>
-        <div class=stat-label data-i18n=todo>鏈畬鎴?/div>
-        <div class=stat-num id=todoCount>0</div>
-      </div>
-    </div>
-    <div class=stat-card>
-      <div class=stat-icon done>
-        <svg width=18 height=18 viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=2.5><circle cx=12 cy=12 r=10/><path d=M8 12l3 3 5-5 stroke-linecap=round stroke-linejoin=round/></svg>
-      </div>
-      <div class=stat-info>
-        <div class=stat-label data-i18n=done>宸插畬鎴?/div>
-        <div class=stat-num id=doneCount>0</div>
+    <!-- 语言切换 -->
+    <div class="lang-switch" id="langSwitch">
+      <button class="lang-current" id="langBtn">&#x1F310;</button>
+      <div class="lang-dropdown" id="langDropdown">
+        <button class="lang-option" data-lang="zh">&#x1F1E8;&#x1F1F3; &#x4E2D;&#x6587;</button>
+        <button class="lang-option" data-lang="ja">&#x1F1EF;&#x1F1F5; &#x65E5;&#x672C;&#x8A9E;</button>
+        <button class="lang-option" data-lang="ko">&#x1F1F0;&#x1F1F7; &#xD55C;&#xAD6D;&#xC5B4;</button>
+        <button class="lang-option" data-lang="en">&#x1F1FA;&#x1F1F8; English</button>
+        <button class="lang-option" data-lang="es">&#x1F1EA;&#x1F1F8; Espa&#xF1;ol</button>
       </div>
     </div>
   </div>
 
-  <div class=input-area>
-    <input type=text id=taskInput data-i18n-placeholder=placeholder placeholder=浠婂ぉ鎯冲仛浠€涔堬紵 autofocus>
-    <select class=priority-select id=prioritySelect>
-      <option value=medium data-i18n=priMedium>涓紭鍏堢骇</option>
-      <option value=high data-i18n=priHigh>楂樹紭鍏堢骇</option>
-      <option value=low data-i18n=priLow>浣庝紭鍏堢骇</option>
+  <div class="stats-row">
+    <div class="stat-card">
+      <div class="stat-icon todo">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/></svg>
+      </div>
+      <div class="stat-info">
+        <div class="stat-label" data-i18n="todo">&#x672A;&#x5B8C;&#x6210;</div>
+        <div class="stat-num" id="todoCount">0</div>
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon done">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="stat-info">
+        <div class="stat-label" data-i18n="done">&#x5DF2;&#x5B8C;&#x6210;</div>
+        <div class="stat-num" id="doneCount">0</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="input-area">
+    <input type="text" id="taskInput" data-i18n-placeholder="placeholder" placeholder="今天想做什么？" autofocus>
+    <select class="priority-select" id="prioritySelect">
+      <option value="medium" data-i18n="priMedium">&#x4E2D;&#x4F18;&#x5148;&#x7EA7;</option>
+      <option value="high" data-i18n="priHigh">&#x9AD8;&#x4F18;&#x5148;&#x7EA7;</option>
+      <option value="low" data-i18n="priLow">&#x4F4E;&#x4F18;&#x5148;&#x7EA7;</option>
     </select>
-    <button class=btn-add id=addBtn>
-      <svg width=14 height=14 viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=3><line x1=12 y1=5 x2=12 y2=19/><line x1=5 y1=12 x2=19 y2=12/></svg>
-      <span data-i18n=add>娣诲姞</span>
+    <button class="btn-add" id="addBtn">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      <span data-i18n="add">&#x6DFB;&#x52A0;</span>
     </button>
   </div>
 
-  <div class=toolbar>
-    <span class=toolbar-title data-i18n=taskList>浠诲姟鍒楄〃</span>
-    <div class=toolbar-actions>
-      <button class=tool-btn id=clearDoneBtn style=display:none data-i18n=clearDone>娓呯┖宸插畬鎴?/button>
-      <button class=tool-btn danger id=clearAllBtn style=display:none data-i18n=clearAll>鍏ㄩ儴娓呯┖</button>
+  <div class="toolbar">
+    <span class="toolbar-title" data-i18n="taskList">&#x4EFB;&#x52A1;&#x5217;&#x8868;</span>
+    <div class="toolbar-actions">
+      <button class="tool-btn" id="clearDoneBtn" style="display:none" data-i18n="clearDone">&#x6E05;&#x7A7A;&#x5DF2;&#x5B8C;&#x6210;</button>
+      <button class="tool-btn danger" id="clearAllBtn" style="display:none" data-i18n="clearAll">&#x5168;&#x90E8;&#x6E05;&#x7A7A;</button>
     </div>
   </div>
 
-  <div class=task-list id=taskList>
-    <div class=empty-state id=emptyState>
-      <svg viewBox=0 0 56 56 fill=none>
-        <circle cx=28 cy=22 r=16 fill=#ede8f8/>
-        <circle cx=20 cy=18 r=2 fill=#7c6fd6/>
-        <circle cx=28 cy=14 r=2.5 fill=#9180e8/>
-        <circle cx=36 cy=18 r=2 fill=#7c6fd6/>
-        <path d=M16 36c0-4 5-12 12-12s12 8 12 12 fill=#ede8f8/>
-        <path d=M18 38c3 2 6 3 10 3s7-1 10-3 stroke=#7c6fd6 stroke-width=1.5 stroke-linecap=round/>
-        <circle cx=28 cy=50 r=4 fill=#ede8f8/>
+  <div class="task-list" id="taskList">
+    <div class="empty-state" id="emptyState">
+      <svg viewBox="0 0 56 56" fill="none">
+        <circle cx="28" cy="22" r="16" fill="#ede8f8"/>
+        <circle cx="20" cy="18" r="2" fill="#7c6fd6"/>
+        <circle cx="28" cy="14" r="2.5" fill="#9180e8"/>
+        <circle cx="36" cy="18" r="2" fill="#7c6fd6"/>
+        <path d="M16 36c0-4 5-12 12-12s12 8 12 12" fill="#ede8f8"/>
+        <path d="M18 38c3 2 6 3 10 3s7-1 10-3" stroke="#7c6fd6" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="28" cy="50" r="4" fill="#ede8f8"/>
       </svg>
-      <div class=empty-title data-i18n=emptyTitle>涓€鍒囧敖鍦ㄦ帉鎻?/div>
-      <div class=empty-sub data-i18n=emptySub>杩樻病鏈変换鍔★紝娣诲姞绗竴涓惂</div>
+      <div class="empty-title" data-i18n="emptyTitle">&#x4E00;&#x5207;&#x5C3D;&#x5728;&#x638C;&#x63E1;</div>
+      <div class="empty-sub" data-i18n="emptySub">&#x8FD8;&#x6CA1;&#x6709;&#x4EFB;&#x52A1;&#xFF0C;&#x6DFB;&#x52A0;&#x7B2C;&#x4E00;&#x4E2A;&#x5427;</div>
     </div>
   </div>
 </div>
 
 <script>
-/* ===== 澶氳瑷€ ===== */
+/* ===== 多语言 ===== */
 const i18n = {
   zh: {
-    title: '鎴戠殑寰呭姙娓呭崟', subtitle: '绠＄悊浣犵殑鏃ュ父浠诲姟',
-    todo: '鏈畬鎴?, done: '宸插畬鎴?,
-    placeholder: '浠婂ぉ鎯冲仛浠€涔堬紵',
-    priMedium: '涓紭鍏堢骇', priHigh: '楂樹紭鍏堢骇', priLow: '浣庝紭鍏堢骇',
-    add: '娣诲姞',
-    taskList: '浠诲姟鍒楄〃', clearDone: '娓呯┖宸插畬鎴?, clearAll: '鍏ㄩ儴娓呯┖',
-    emptyTitle: '涓€鍒囧敖鍦ㄦ帉鎻?, emptySub: '杩樻病鏈変换鍔★紝娣诲姞绗竴涓惂',
-    tag: { high:'楂?, medium:'涓?, low:'浣? },
-    confirmClearAll: '纭畾瑕佹竻绌烘墍鏈変换鍔″悧锛熸鎿嶄綔涓嶅彲鎾ら攢銆?,
-    editTitle: '缂栬緫', delTitle: '鍒犻櫎'
+    title: '我的待办清单', subtitle: '管理你的日常任务',
+    todo: '未完成', done: '已完成',
+    placeholder: '今天想做什么？',
+    priMedium: '中优先级', priHigh: '高优先级', priLow: '低优先级',
+    add: '添加',
+    taskList: '任务列表', clearDone: '清空已完成', clearAll: '全部清空',
+    emptyTitle: '一切尽在掌握', emptySub: '还没有任务，添加第一个吧',
+    tag: { high:'高', medium:'中', low:'低' },
+    confirmClearAll: '确定要清空所有任务吗？此操作不可撤销。',
+    editTitle: '编辑', delTitle: '删除'
   },
   ja: {
-    title: '銉炪偆銉偣銉?, subtitle: '姣庢棩銇偪銈广偗銈掔鐞?,
-    todo: '鏈畬浜?, done: '瀹屼簡',
-    placeholder: '浠婃棩銇綍銈掋仚銈嬶紵',
-    priMedium: '涓劒鍏?, priHigh: '楂樺劒鍏?, priLow: '浣庡劒鍏?,
-    add: '杩藉姞',
-    taskList: '銈裤偣銈竴瑕?, clearDone: '瀹屼簡銈掑墛闄?, clearAll: '銇欍伖銇﹀墛闄?,
-    emptyTitle: '婧栧倷瀹屼簡', emptySub: '銇俱仩銈裤偣銈亴銇傘倞銇俱仜銈撱€佹渶鍒濄伄銈裤偣銈倰杩藉姞銇椼伨銇椼倗銇?,
-    tag: { high:'楂?, medium:'涓?, low:'浣? },
-    confirmClearAll: '銇欍伖銇︺伄銈裤偣銈倰鍓婇櫎銇椼伨銇欍亱锛熴亾銇搷浣溿伅鍙栥倞娑堛仜銇俱仜銈撱€?,
-    editTitle: '绶ㄩ泦', delTitle: '鍓婇櫎'
+    title: 'マイリスト', subtitle: '毎日のタスクを管理',
+    todo: '未完了', done: '完了',
+    placeholder: '今日は何をする？',
+    priMedium: '中優先', priHigh: '高優先', priLow: '低優先',
+    add: '追加',
+    taskList: 'タスク一覧', clearDone: '完了を削除', clearAll: 'すべて削除',
+    emptyTitle: '準備完了', emptySub: 'まだタスクがありません、最初のタスクを追加しましょう',
+    tag: { high:'高', medium:'中', low:'低' },
+    confirmClearAll: 'すべてのタスクを削除しますか？この操作は取り消せません。',
+    editTitle: '編集', delTitle: '削除'
   },
   ko: {
-    title: '頃?鞚?氇╇', subtitle: '鞚检儊 鞐呺 甏€毽?,
-    todo: '氙胳檮耄?, done: '鞕勲',
-    placeholder: '鞓る姌 頃?鞚检潃?',
-    priMedium: '欷戧皠 鞖办劆', priHigh: '雴掛潃 鞖办劆', priLow: '雮潃 鞖办劆',
-    add: '於旉皜',
-    taskList: '頃?鞚?氇╇', clearDone: '鞕勲 頃 靷牅', clearAll: '鞝勳泊 靷牅',
-    emptyTitle: '欷€牍?鞕勲', emptySub: '鞎勳 頃?鞚检澊 鞐嗢姷雼堧嫟. 觳?氩堨Ц 頃?鞚检潉 於旉皜頃?氤挫劯鞖?',
-    tag: { high:'雴掛潓', medium:'欷戧皠', low:'雮潓' },
-    confirmClearAll: '氇摖 頃?鞚检潉 靷牅頃橃嫓瓴犾姷雼堦箤? 鞚?鞛戩梾鞚€ 旆唽頃?靾?鞐嗢姷雼堧嫟.',
-    editTitle: '韼胳', delTitle: '靷牅'
+    title: '할 일 목록', subtitle: '일상 업무 관리',
+    todo: '미완료', done: '완료',
+    placeholder: '오늘 할 일은?',
+    priMedium: '중간 우선', priHigh: '높은 우선', priLow: '낮은 우선',
+    add: '추가',
+    taskList: '할 일 목록', clearDone: '완료 항목 삭제', clearAll: '전체 삭제',
+    emptyTitle: '준비 완료', emptySub: '아직 할 일이 없습니다. 첫 번째 할 일을 추가해 보세요.',
+    tag: { high:'높음', medium:'중간', low:'낮음' },
+    confirmClearAll: '모든 할 일을 삭제하시겠습니까? 이 작업은 취소할 수 없습니다.',
+    editTitle: '편집', delTitle: '삭제'
   },
   en: {
     title: 'My To-Do List', subtitle: 'Manage your daily tasks',
@@ -353,13 +353,13 @@ const i18n = {
   es: {
     title: 'Mi Lista de Tareas', subtitle: 'Gestiona tus tareas diarias',
     todo: 'Pendiente', done: 'Hecho',
-    placeholder: '驴Qu茅 hacer hoy?',
+    placeholder: '¿Qué hacer hoy?',
     priMedium: 'Media', priHigh: 'Alta', priLow: 'Baja',
     add: 'Agregar',
     taskList: 'Lista de Tareas', clearDone: 'Borrar Hechos', clearAll: 'Borrar Todo',
-    emptyTitle: 'Todo en orden', emptySub: 'No hay tareas a煤n. 隆Agrega la primera!',
+    emptyTitle: 'Todo en orden', emptySub: 'No hay tareas aún. ¡Agrega la primera!',
     tag: { high:'Alta', medium:'Med', low:'Baja' },
-    confirmClearAll: '驴Eliminar todas las tareas? No se puede deshacer.',
+    confirmClearAll: '¿Eliminar todas las tareas? No se puede deshacer.',
     editTitle: 'Editar', delTitle: 'Eliminar'
   }
 };
@@ -376,14 +376,14 @@ function applyLang() {
   document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
     el.placeholder = t(el.dataset.i18nPlaceholder);
   });
-  // 璇█鎸夐挳鍥炬爣
-  const flagMap = { zh:'馃嚚馃嚦', ja:'馃嚡馃嚨', ko:'馃嚢馃嚪', en:'馃嚭馃嚫', es:'馃嚜馃嚫' };
-  document.getElementById('langBtn').textContent = flagMap[currentLang] || '馃寪';
-  // 楂樹寒褰撳墠璇█
+  // 语言按钮图标
+  const flagMap = { zh:'🇨🇳', ja:'🇯🇵', ko:'🇰🇷', en:'🇺🇸', es:'🇪🇸' };
+  document.getElementById('langBtn').textContent = flagMap[currentLang] || '🌐';
+  // 高亮当前语言
   document.querySelectorAll('.lang-option').forEach(opt => {
     opt.classList.toggle('active', opt.dataset.lang === currentLang);
   });
-  // 鏇存柊椤甸潰鏍囬
+  // 更新页面标题
   document.title = t('title');
   document.documentElement.lang = currentLang === 'zh' ? 'zh-CN' : currentLang === 'ja' ? 'ja-JP' : currentLang === 'ko' ? 'ko-KR' : currentLang === 'es' ? 'es-ES' : 'en-US';
   render();
@@ -395,7 +395,7 @@ function changeLang(lang) {
   applyLang();
 }
 
-// 涓嬫媺鑿滃崟
+// 下拉菜单
 document.getElementById('langBtn').addEventListener('click', () => {
   document.getElementById('langDropdown').classList.toggle('open');
 });
@@ -411,7 +411,7 @@ document.addEventListener('click', e => {
   }
 });
 
-/* ===== 浠诲姟鏁版嵁 ===== */
+/* ===== 任务数据 ===== */
 const STORAGE_KEY = 'todo_tasks';
 let tasks = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
 tasks = tasks.map(t => ({ done: t.done, text: t.text, priority: t.priority || 'medium' }));
@@ -466,13 +466,13 @@ function render() {
       const editBtn = document.createElement('button');
       editBtn.className = 'task-btn edit';
       editBtn.title = t('editTitle');
-      editBtn.innerHTML = '鉁?;
+      editBtn.innerHTML = '✎';
       editBtn.addEventListener('click', () => startEdit(i, textSpan));
 
       const delBtn = document.createElement('button');
       delBtn.className = 'task-btn del';
       delBtn.title = t('delTitle');
-      delBtn.innerHTML = '脳';
+      delBtn.innerHTML = '×';
       delBtn.addEventListener('click', () => {
         tasks.splice(i, 1);
         save(); render(); updateStats();
